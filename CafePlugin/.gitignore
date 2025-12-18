@@ -1,0 +1,13 @@
+.gradle
+/build
+/run
+
+# Ignore Gradle GUI config
+gradle-app.setting
+
+# Ignore Gradle build output
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Ignore Gradle cache
+.gradle/

@@ -1,0 +1,4 @@
+name: CafePlugin
+version: '1.0-SNAPSHOT'
+main: cafe.smp.cafePlugin.CafePlugin
+api-version: '1.21'

@@ -1,0 +1,14 @@
+package cafe.smp.cafePlugin;
+
+import org.bukkit.Bukkit;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+import org.bukkit.event.player.AsyncPlayerChatEvent;
+
+public class CafeEventListener implements Listener {
+
+    @EventHandler
+    public void onEvent(AsyncPlayerChatEvent e){
+        Bukkit.getLogger().info(e.getEventName());
+    }
+}

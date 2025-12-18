@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Distribution / packaging
+.Python
+.env/
+.venv/
+lib/
+include/
+bin/
+share/
+*.egg
+*.whl
+
+# Flask-specific
+instance/
+.flaskenv
+
+# Editor-specific
+.vscode/
+.idea/
+
+# Logs and databases
+*.log
+*.sqlite
+/tmp/
+
+# Uploaded files (if any)
+/uploads/
+
+#dotenv files
+.env
